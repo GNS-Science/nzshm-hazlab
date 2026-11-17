@@ -17,6 +17,7 @@ dependencies = [
   "nzshm-common>=0.9.3",
   "toshi-hazard-store>=2.0.0",
   "matplotlib>=3.11.0",
+  "plotly>=6.9.0",
 ]
 
 [project.optional-dependencies]
