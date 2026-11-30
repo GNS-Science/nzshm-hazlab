@@ -1,5 +1,10 @@
 # Changelog 
 
+## [Unreleased]
+### Changed
+ - python: requires >=3.12,<4 (dropped 3.11); test matrix 3.12, 3.13, 3.14
+ - deps: major: nzshm-common 0.10→0.11, nzshm-model 0.15→0.16, toshi-hazard-post 0.8→0.9
+
 ## [0.1.6] 2026-11-13
 ### Changed
  - deps: major: toshi-hazard-post 0.7.4→0.8.0 (minimum raised to 0.8.0; THPHazardLoader ported to new data API), pyarrow 24→26, argon2-cffi-bindings, backrefs, multidict, pillow, pymdown-extensions, smart-open, watchdog, wcmatch (incl. security fixes: multidict, pillow, soupsieve), filelock 3.29→4.2 (security fixes)
