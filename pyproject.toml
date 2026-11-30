@@ -7,7 +7,7 @@ authors = [
   {name = "Chris DiCaprio", email = "christopher.dicaprio@gmail.com"},
 ]
 license = "AGPL-3.0"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.12,<4"
 dependencies = [
   "pandas>=2.2.3,<4.0.0",
   "numpy>=1.26.4,<3",
