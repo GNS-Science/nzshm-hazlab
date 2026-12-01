@@ -1,6 +1,6 @@
 # Changelog 
 
-## [Unreleased]
+## [0.2.0] 2026-12-01
 ### Changed
  - python: requires >=3.12,<4 (dropped 3.11); test matrix 3.12, 3.13, 3.14
  - deps: major: nzshm-common 0.10→0.11, nzshm-model 0.15→0.16, toshi-hazard-post 0.8→0.9
