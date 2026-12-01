@@ -17,7 +17,7 @@ uv run pytest --mpl tests/data/test_hazard_curves.py::test_uhs  # single test
 uv run pytest --mpl -k keyword                                  # filter by keyword
 
 # Tests with coverage report
-uv run tox -e py311
+uv run tox -e py312
 
 # Format (ruff)
 uv run tox -e format

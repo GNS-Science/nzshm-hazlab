@@ -78,7 +78,7 @@ text editors that support them. Only a single test environment is
 required:
 
 ```console
-$ uv run tox -e py311
+$ uv run tox -e py312
 
 ...
 
